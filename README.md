@@ -209,7 +209,7 @@ EOF
 #### Add the CRI-O repository
 
 ```bash
-cat <<EOF | tee /etc/yum.repos.d/cri-o.repo
+cat <<EOF | sudo tee /etc/yum.repos.d/cri-o.repo
 [cri-o]
 name=CRI-O
 baseurl=https://download.opensuse.org/repositories/isv:/cri-o:/stable:/$CRIO_VERSION/rpm/
