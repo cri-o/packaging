@@ -196,7 +196,7 @@ CRIO_VERSION=v1.37
 #### Add the Kubernetes repository
 
 ```bash
-cat <<EOF | tee /etc/yum.repos.d/kubernetes.repo
+cat <<EOF | sudo tee /etc/yum.repos.d/kubernetes.repo
 [kubernetes]
 name=Kubernetes
 baseurl=https://pkgs.k8s.io/core:/stable:/$KUBERNETES_VERSION/rpm/
