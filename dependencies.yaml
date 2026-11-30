@@ -233,7 +233,7 @@ dependencies:
         match: '"cri-tools-'
 
   - name: runc (latest)
-    version: v1.5.3
+    version: v1.6.0
     upstream:
       flavour: github
       url: opencontainers/runc
