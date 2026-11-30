@@ -1,4 +1,4 @@
-ARG FROM=fedora:44
+ARG FROM=fedora:45
 FROM $FROM
 
 ARG PROJECT_PATH=prerelease:/main
