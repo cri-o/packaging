@@ -222,7 +222,7 @@ dependencies:
         match: '"conmon-rs-v1'
 
   - name: cri-tools (latest)
-    version: v1.37.0
+    version: v1.38.0
     upstream:
       flavour: github
       url: kubernetes-sigs/cri-tools
